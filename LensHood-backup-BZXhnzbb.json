@@ -1,0 +1,20 @@
+{
+    "fileFormatVersion": "1",
+    "parameterSets": {
+        "New set 1": {
+            "adapter_height": "4",
+            "c_ht": "45",
+            "d1_inside": "63.799999999999997",
+            "d2_inside": "71",
+            "f_dt": "0",
+            "f_ht": "1.1000000000000001",
+            "f_open": "true",
+            "f_rot": "-45",
+            "f_th": "1.1000000000000001",
+            "f_up": "0",
+            "flange_angle": "80",
+            "flanges": "2",
+            "thickness": "2.5"
+        }
+    }
+}

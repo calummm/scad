@@ -1,0 +1,23 @@
+{
+    "parameterSets": {
+        "design default values": {
+            "filament_hole_offset": "15.1",
+            "gear_diameter": "12",
+            "mount_depth": "12.5",
+            "mount_height": "32.7",
+            "mount_width": "42.4",
+            "roller_diameter": "13",
+            "tolerance": "0.5"
+        },
+        "big": {
+            "filament_hole_offset": "15.1",
+            "gear_diameter": "12",
+            "mount_depth": "12.5",
+            "mount_height": "32.7",
+            "mount_width": "42.4",
+            "roller_diameter": "13",
+            "tolerance": "0.5"
+        }
+    },
+    "fileFormatVersion": "1"
+}

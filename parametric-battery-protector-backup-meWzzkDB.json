@@ -1,0 +1,24 @@
+{
+    "fileFormatVersion": "1",
+    "parameterSets": {
+        "Voscel": {
+            "battery_height": "48",
+            "battery_length": "118",
+            "battery_width": "35.799999999999997",
+            "chamfer": "yes",
+            "chamfer_offset": "12",
+            "cutout_height": "12",
+            "cutout_pushback": "35",
+            "cutout_width": "12",
+            "cuttout_length": "22",
+            "fillet": "1.5",
+            "guard_height": "25",
+            "guard_length": "80",
+            "label": "VOSCEL",
+            "label_depth": "0.59999999999999998",
+            "label_offset": "3",
+            "label_size": "6.5",
+            "wall_thickness": "2"
+        }
+    }
+}
